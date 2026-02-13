@@ -1,0 +1,31 @@
+graph TB
+    subgraph Workshop
+        direction LR
+        W1["Hydro Meter"]
+        LC["Load Center"]
+        GH["Goat House"]
+        CC["Chicken Coop"]
+
+        WL["Workshop Lights"]
+        WR["Workshop Receptacles"]
+        WELD["Welding Equipment"]
+        SR["Server Rack"]
+        FH["Fume Hood"]
+        LS["Laser Cutter"]
+
+        W1 -->|100A@240v| LC
+
+        LC -->|15A@240v| WL
+        LC -->|15A@240v| WR
+
+        LC -->|40A@240v| WELD
+
+        LC -->|30A@240v| SR
+
+        LC -->|20A@240v| FH
+
+        LC -->|20A@240v| LS
+
+        LC -->|30A@240v| GH
+        LC -->|30A@240v| CC
+    end

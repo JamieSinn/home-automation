@@ -1,0 +1,28 @@
+graph TB
+    subgraph Harmony
+        H1["🏠 Hydro One"]
+        M["Mornington"]
+
+        CC["🐓 Chicken Coop"]
+        GH["🐐 Goat House"]
+        H["🏡 House"]
+        W["🔧 Workshop"]
+
+        H1 -->|power| H
+        H1 -->|power| W
+        M -->|fiber| W
+
+        W -->|power| CC
+        W -->|power| GH
+        W -->|fiber| CC
+        W -->|fiber| GH
+        W -->|fiber| H
+
+        style M fill:#FF2200,stroke:#333,stroke-width:3px
+        style H1 fill:#005B66,stroke:#333,stroke-width:3px
+        style CC fill:#AA4214,stroke:#333,stroke-width:2px
+        style GH fill:#C8A882,stroke:#333,stroke-width:2px
+        style H fill:#868622,stroke:#333,stroke-width:2px
+        style W fill:#232323,stroke:#333,stroke-width:2px
+    end
+

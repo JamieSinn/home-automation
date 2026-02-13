@@ -1,0 +1,18 @@
+graph TB
+    subgraph Fume Hood
+        direction TB
+        LC["Load Center"]
+
+        FHP["Fume Hood Power"]
+
+        VFD["Variable Frequency Drive"]
+        FAN["Fume Hood Fan"]
+        LT["Fume Hood Light"]
+
+        LC -->|20A@240v| FHP
+
+        FHP -->|20A@240v| VFD
+        FHP -->|20A@240v| LT
+
+        VFD -->|10A@240v| FAN
+    end

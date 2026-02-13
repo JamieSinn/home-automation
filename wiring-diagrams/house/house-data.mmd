@@ -1,0 +1,27 @@
+graph TB
+    subgraph House
+        direction LR
+        W[Workshop]
+
+        BSMT[Basement Rack]
+        O1["Office 1"]
+        LR[Living Room]
+        DIN[Dining Room]
+        GBR[Guest Bedroom]
+        BR[Master Bedroom]
+        BTH[Bathroom]
+        ATT[Attic]
+
+        W -->|12 SM Fiber| BSMT
+
+        BSMT -->|2 Cat6| O1
+        BSMT -->|2 Cat6| GBR
+
+
+        BSMT -->|4 SM Fiber| ATT
+        BSMT -->|4 Cat6| ATT
+        ATT -->|Cat6| LR
+        ATT -->|Cat6| DIN
+        ATT -->|Cat6| BR
+        ATT -->|Cat6| BTH
+    end

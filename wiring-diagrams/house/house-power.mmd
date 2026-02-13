@@ -1,0 +1,61 @@
+graph TB
+    subgraph House
+        direction LR
+        H1["Hydro Meter"]
+        LC["Load Center"]
+
+        DRL["Dining Room Lights"]
+        DRR["Dining Room Receptacles"]
+
+        LRL["Living Room Lights"]
+        LRR["Living Room Receptacles"]
+
+        KL["Kitchen Lights"]
+        KR["Kitchen Receptacles"]
+        KS["Kitchen Stove"]
+        KD["Kitchen Dishwasher"]
+
+        GBRL["Guest Bedroom Lights"]
+        GBRR["Guest Bedroom Receptacles"]
+
+        MBRL["Master Bedroom Lights"]
+        MBRR["Master Bedroom Receptacles"]
+
+        BRL["Bathroom Lights"]
+        BRR["Bathroom Receptacles"]
+
+        LRL["Laundry Room Lights"]
+        LRR["Laundry Room Receptacles"]
+
+        BSL["Basement Lights"]
+        BSR["Basement Receptacles"]
+
+        H1 -->|100A@240v| LC
+
+        LC -->|40A@240v| KD
+        LC -->|40A@240v| KS
+
+        LC -->|15A@120v| DRL
+        LC -->|15A@120v| DRR
+
+        LC -->|15A@120v| LRL
+        LC -->|15A@120v| LRR
+
+        LC -->|15A@120v| KL
+        LC -->|15A@120v| KR
+
+        LC -->|15A@120v| GBRL
+        LC -->|15A@120v| GBRR
+
+        LC -->|15A@120v| MBRL
+        LC -->|15A@120v| MBRR
+
+        LC -->|15A@120v| BRL
+        LC -->|15A@120v| BRR
+
+        LC -->|15A@120v| LRL
+        LC -->|15A@120v| LRR
+
+        LC -->|15A@120v| BSL
+        LC -->|15A@120v| BSR
+    end
